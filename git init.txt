@@ -2,4 +2,4 @@ git init
 git add .
 git commit -m "Initial commit"
 git remote add origin https://github.com/BaluSayabannaNandiwale/my-profilo.git
-git push -u origin master
+git push --set-upstream origin main
